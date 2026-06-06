@@ -1,0 +1,22 @@
+# Environments
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor
+*.swp
+*.swo
+
+# Data & Backups
+data/inputs/*
+data/outputs/*
+backups/*
+!data/inputs/.gitkeep
+!data/outputs/.gitkeep
+!backups/.gitkeep
+
+# OS
+.DS_Store 
